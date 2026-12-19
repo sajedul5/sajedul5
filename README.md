@@ -1,9 +1,9 @@
-# Hi, I'm Sajedul — AWS Cloud Cost Optimization & DevOps Engineer
+# Hi, I'm Sajedul — Senior DevOps Engineer, AWS Cloud Cost Optimization
 
 I help startups, SaaS and AI teams **cut cloud costs** and run infrastructure that is **reliable, secure and automated**.
 
 **Remote from Dhaka, Bangladesh · Available in Australian business hours**\
-**9 AWS microcredentials · Google Cloud Professional Cloud Architect · 5 years in DevOps, 6 in tech**
+**9 AWS microcredentials · Google Cloud Professional Cloud Architect · Speaker, AWS Community Day Bangladesh 2024 · 5 years in DevOps, 6 in tech**
 
 📅 [Book a free 20-minute AWS cost review](https://calendly.com/sajedul-islam-devops/free-20-min-aws-cost-review) · [LinkedIn](https://www.linkedin.com/in/sajedul-islam-devops) · [Certifications on Credly](https://www.credly.com/users/md-sajedul-islam-devops)
 
@@ -40,6 +40,15 @@ I help startups, SaaS and AI teams **cut cloud costs** and run infrastructure th
 - [opentelemetry-jaeger-kubernetes](https://github.com/sajedul5/opentelemetry-jaeger-kubernetes) — distributed tracing on Kubernetes with the OpenTelemetry Collector and Jaeger
 
 **Currently building (FinOps):** [aws-cost-waste-finder](https://github.com/sajedul5/aws-cost-waste-finder) · [aws-finops-guardrails](https://github.com/sajedul5/aws-finops-guardrails) · [gpu-ai-workload-cost-optimizer](https://github.com/sajedul5/gpu-ai-workload-cost-optimizer)
+
+## Articles
+
+- [38 million photos, 62% cheaper storage: an Amazon S3 Glacier Instant Retrieval case study](https://medium.com/p/1f8fda0a1f6b)
+- [I built a free tool that finds wasted AWS spend](https://medium.com/p/53fe2d8b286b)
+- [Amazon EKS setup with Prometheus and Grafana monitoring](https://medium.com/p/369a83b90072)
+- [How to set up a 3-node Redis Sentinel cluster with a virtual IP](https://medium.com/p/0739eea02f7d)
+
+[All articles on Medium](https://medium.com/@sishakil546)
 
 ## Tools
 
