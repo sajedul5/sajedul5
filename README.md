@@ -1,8 +1,8 @@
-# Hi, I'm Sajedul — Senior DevOps Engineer, AWS Cloud Cost Optimization
+# Hi, I'm Sajedul — Cloud Architecture, Security and Cost Optimization
 
-I help startups, SaaS and AI teams **cut cloud costs** and run infrastructure that is **reliable, secure and automated**.
+Senior DevOps Engineer in Dhaka. I design and build AWS and Google Cloud systems that are **secure, highly available and not expensive**.
 
-**Remote from Dhaka, Bangladesh · Available in Australian business hours**\
+**Working with teams in Bangladesh, the USA and worldwide**\
 **9 AWS microcredentials · Google Cloud Professional Cloud Architect · Speaker, AWS Community Day Bangladesh 2024 · 5 years in DevOps, 6 in tech**
 
 📅 [Book a free 20-minute AWS cost review](https://calendly.com/sajedul-islam-devops/free-20-min-aws-cost-review) · [LinkedIn](https://www.linkedin.com/in/sajedul-islam-devops) · [Certifications on Credly](https://www.credly.com/users/md-sajedul-islam-devops)
@@ -13,12 +13,13 @@ I help startups, SaaS and AI teams **cut cloud costs** and run infrastructure th
 
 | Environment | What I did | Result |
 |---|---|---|
-| AI image-processing platform for a global FMCG brand (AWS) | GPU EC2 rightsizing and usage optimization; MongoDB Atlas cluster-tier tuning | **US$6,840/year saved** (US$2,640 on GPU EC2 + US$4,200 on MongoDB Atlas) |
-| Enterprise GCP estate for a large microfinance organization (~US$20K/month) | Compute Engine rightsizing, automated idle-VM shutdown, 30-day snapshot lifecycle, GKE node-pool rightsizing | **~US$240K/year environment** managed and cost-optimized |
+| AI image-processing platform (AWS) | GPU EC2 rightsizing and usage optimization; MongoDB Atlas cluster-tier tuning | **Lower yearly spend** on GPU servers and the database |
+| Enterprise ERP platform (Google Cloud) | Compute Engine rightsizing, automated idle-VM shutdown, 30-day snapshot lifecycle, GKE node-pool rightsizing | **Spend kept under control** while the ERP stayed highly available |
 | National telco, 13 production microservices | Highly available multi-master Kubernetes on private cloud, Jenkins CI/CD with controlled rollout and rollback, end-to-end observability | **13 microservices** in production |
 
 ## What I can do for you
 
+- **Cloud architecture** — secure, highly available AWS and Google Cloud design, built with Terraform
 - **AWS cost audit** — idle, oversized and hidden costs across EC2, RDS, S3, NAT Gateway and data transfer
 - **Cost optimization** — rightsizing, Savings Plans and Reserved Instances, Spot, autoscaling, storage and snapshot lifecycle
 - **GPU and AI workload cost** — choosing best-value GPU instance types and keeping them busy
@@ -34,12 +35,14 @@ I help startups, SaaS and AI teams **cut cloud costs** and run infrastructure th
 
 ## Projects
 
+- [aws-cost-waste-finder](https://github.com/sajedul5/aws-cost-waste-finder) — free, read-only tool that finds unused AWS resources and shows the possible monthly savings: web page, CLI and Docker
+- [aws-finops-guardrails](https://github.com/sajedul5/aws-finops-guardrails) — Terraform modules for budgets, cost anomaly alerts, tag rules and off-hours shutdown
 - [kubernetes-http-request-hpa](https://github.com/sajedul5/kubernetes-http-request-hpa) — event-driven autoscaling on live HTTP traffic with KEDA, Prometheus and Grafana: scale on real demand instead of over-provisioning
 - [terraform-aws-infra-github-actions](https://github.com/sajedul5/terraform-aws-infra-github-actions) — dev/test/prod AWS infrastructure with Terraform and GitHub Actions; keyless OIDC access to AWS, no stored credentials
 - [aws-3-tier-architecture-terraform](https://github.com/sajedul5/aws-3-tier-architecture-terraform) — production-style 3-tier AWS architecture: VPC, public and internal ALBs, Auto Scaling Groups, NAT Gateways and RDS
 - [opentelemetry-jaeger-kubernetes](https://github.com/sajedul5/opentelemetry-jaeger-kubernetes) — distributed tracing on Kubernetes with the OpenTelemetry Collector and Jaeger
 
-**Currently building (FinOps):** [aws-cost-waste-finder](https://github.com/sajedul5/aws-cost-waste-finder) · [aws-finops-guardrails](https://github.com/sajedul5/aws-finops-guardrails) · [gpu-ai-workload-cost-optimizer](https://github.com/sajedul5/gpu-ai-workload-cost-optimizer)
+**Currently building:** [gpu-ai-workload-cost-optimizer](https://github.com/sajedul5/gpu-ai-workload-cost-optimizer)
 
 ## Articles
 
