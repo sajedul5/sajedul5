@@ -39,7 +39,6 @@ Senior DevOps Engineer in Dhaka. I design and build AWS and Google Cloud systems
 - [aws-finops-guardrails](https://github.com/sajedul5/aws-finops-guardrails) — Terraform modules for budgets, cost anomaly alerts, tag rules and off-hours shutdown
 - [kubernetes-http-request-hpa](https://github.com/sajedul5/kubernetes-http-request-hpa) — event-driven autoscaling on live HTTP traffic with KEDA, Prometheus and Grafana: scale on real demand instead of over-provisioning
 - [terraform-aws-infra-github-actions](https://github.com/sajedul5/terraform-aws-infra-github-actions) — dev/test/prod AWS infrastructure with Terraform and GitHub Actions; keyless OIDC access to AWS, no stored credentials
-- [aws-3-tier-architecture-terraform](https://github.com/sajedul5/aws-3-tier-architecture-terraform) — production-style 3-tier AWS architecture: VPC, public and internal ALBs, Auto Scaling Groups, NAT Gateways and RDS
 - [opentelemetry-jaeger-kubernetes](https://github.com/sajedul5/opentelemetry-jaeger-kubernetes) — distributed tracing on Kubernetes with the OpenTelemetry Collector and Jaeger
 
 **Currently building:** [gpu-ai-workload-cost-optimizer](https://github.com/sajedul5/gpu-ai-workload-cost-optimizer)
