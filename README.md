@@ -5,7 +5,7 @@ Senior DevOps Engineer in Dhaka. I design and build AWS and Google Cloud systems
 **Working with teams in Bangladesh, the USA and worldwide**\
 **9 AWS microcredentials · Google Cloud Professional Cloud Architect · Speaker, AWS Community Day Bangladesh 2024 · 5 years in DevOps, 6 in tech**
 
-📅 [Book a free 20-minute AWS cost review](https://calendly.com/sajedul-islam-devops/free-20-min-aws-cost-review) · [LinkedIn](https://www.linkedin.com/in/sajedul-islam-devops) · [Certifications on Credly](https://www.credly.com/users/md-sajedul-islam-devops)
+📅 [Book a free 20-minute AWS cost review](https://calendly.com/sajedul-islam-devops/free-20-min-aws-cost-review) · [LinkedIn](https://www.linkedin.com/in/sajedul-islam-devops) · [AWS Builder Center](https://builder.aws.com/community/@sajedul) · [Certifications on Credly](https://www.credly.com/users/md-sajedul-islam-devops)
 
 ---
 
